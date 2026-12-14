@@ -1,0 +1,2 @@
+[functions.calculate-travel-fee]
+verify_jwt = false
